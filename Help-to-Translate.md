@@ -1,7 +1,7 @@
 # Our Goal: All Languages of the World
 
-Help to translate to all languages of the world on Zanata:
-https://translate.zanata.org/iteration/view/veganpassport/1.0
+Help to translate to all languages of the world:
+https://www.transifex.com/veganpassport/vegan-passport/live/#www.veganpassport.com
 
 We have now over 25 languages and I would be glad to find more people who natively speak and write a language that is missing on our Vegan Passport.
 
