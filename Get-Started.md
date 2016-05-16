@@ -4,4 +4,4 @@ The Vegan Passport is a free printable card to help strict-vegetarians and vegan
 
 # What is it made with?
 
-This is a Wordpress Theme working with the Plugin Polylang.
+This is a Wordpress Theme working with the Plugin [Polylang](http://polylang.pro).
